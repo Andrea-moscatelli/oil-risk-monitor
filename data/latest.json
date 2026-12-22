@@ -1,67 +1,11 @@
 {
-  "updated_at": "2026-11-23T10:45:17.543307+00:00",
+  "updated_at": "2026-12-22T17:34:40.413666+00:00",
   "vlcc": {
-    "latest": 1519.72,
-    "date": "2026-11-20",
-    "change1d": 1.859956969644161,
-    "change48h": 3.916031317309998,
+    "latest": 1332.4,
+    "date": "2026-12-10",
+    "change1d": -3.803390417881991,
+    "change48h": -3.219245743506305,
     "history": [
-      {
-        "date": "2026-10-12",
-        "value": 3058.09
-      },
-      {
-        "date": "2026-10-13",
-        "value": 3019.31
-      },
-      {
-        "date": "2026-10-14",
-        "value": 2936.62
-      },
-      {
-        "date": "2026-10-15",
-        "value": 2869.03
-      },
-      {
-        "date": "2026-10-16",
-        "value": 2879.71
-      },
-      {
-        "date": "2026-10-19",
-        "value": 2734.66
-      },
-      {
-        "date": "2026-10-20",
-        "value": 2618.92
-      },
-      {
-        "date": "2026-10-21",
-        "value": 2494.2
-      },
-      {
-        "date": "2026-10-22",
-        "value": 2455.33
-      },
-      {
-        "date": "2026-10-23",
-        "value": 2388.21
-      },
-      {
-        "date": "2026-10-26",
-        "value": 2391.18
-      },
-      {
-        "date": "2026-10-27",
-        "value": 2509.33
-      },
-      {
-        "date": "2026-10-28",
-        "value": 2512.04
-      },
-      {
-        "date": "2026-10-29",
-        "value": 2608.57
-      },
       {
         "date": "2026-10-30",
         "value": 2650.01
@@ -125,82 +69,166 @@
       {
         "date": "2026-11-20",
         "value": 1519.72
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1527.26
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1561.61
+      },
+      {
+        "date": "2026-11-25",
+        "value": 1578.96
+      },
+      {
+        "date": "2026-11-26",
+        "value": 1573.74
+      },
+      {
+        "date": "2026-11-27",
+        "value": 1561.27
+      },
+      {
+        "date": "2026-11-30",
+        "value": 1521.75
+      },
+      {
+        "date": "2026-12-01",
+        "value": 1521.75
+      },
+      {
+        "date": "2026-12-02",
+        "value": 1439.88
+      },
+      {
+        "date": "2026-12-03",
+        "value": 1420.12
+      },
+      {
+        "date": "2026-12-04",
+        "value": 1437.43
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1373.69
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1376.72
+      },
+      {
+        "date": "2026-12-09",
+        "value": 1385.08
+      },
+      {
+        "date": "2026-12-10",
+        "value": 1332.4
       }
-    ]
+    ],
+    "stale": false,
+    "fetched_at": "2026-12-22T17:34:40.413666+00:00"
   },
   "attacks": {
-    "count": 7,
-    "window": "2026-11-16 → 2026-11-23",
-    "change7dText": "7 attacchi verificati UKMTO",
+    "count": 17,
+    "window": "2026-12-15 → 2026-12-22",
+    "change7dText": "17 attacchi verificati UKMTO",
     "events": [
       {
-        "date": "2026-11-21",
+        "date": "2026-12-22",
         "type": "Attack",
-        "title": "Attack UKMTO #216 21 November 2026 UKMTO WARNING 216-26 - ATTACK Incident Date: 21 Nov 2026 Incident Time: 0550UTC UKMTO has received a report of an incident 17NM east of Khasab, Oman. A Tanker transiting outbound in the Strait of Hormuz has been hit in the engine room by an unknown projectile. There are no reported casualties at this time. Environmental impact is currently unconfirmed. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
+        "title": "UKMTO #262 · Cargo · Gulf of Oman"
       },
       {
-        "date": "2026-11-21",
+        "date": "2026-12-22",
         "type": "Attack",
-        "title": "Attack UKMTO #215 21 November 2026 UKMTO WARNING 215-26 - ATTACK Incident Date 21 Nov 2026 Incident Time: 0500UTC UKMTO has received a report of an incident 11NM north of Khasab, Oman. A Tanker transiting outbound in the Strait of Hormuz has been hit on the stern by an unknown projectile. There are no reported casualties at this time. Environmental impact is currently unconfirmed. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
+        "title": "UKMTO #261 · Tanker · Gulf of Oman"
       },
       {
-        "date": "2026-11-20",
+        "date": "2026-12-21",
         "type": "Attack",
-        "title": "Attack UKMTO #214 20 November 2026 UKMTO WARNING 214-26 - ATTACK Incident Date: 20 Nov 2026 Incident Time: 1500UTC UKMTO has received a report of an incident 8NM north of Khasab, Oman. A Tanker on an outbound transit of the Strait of Hormuz has been struck on the port bow by an unknown projectile. The CSO has reported a fire onboard the vessel. No casualties have been reported at this time. No environmental impact reported. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
+        "title": "UKMTO #258 · Tanker · Gulf of Oman"
       },
       {
-        "date": "2026-11-20",
-        "type": "Suspicious Activity",
-        "title": "Suspicious Activity UKMTO #213 20 November 2026 UKMTO WARNING 213-26 - SUSPICIOUS ACTIVITY Incident Date: 20 Nov 2026 Incident Time: 1102UTC UKMTO has received a report of an incident 95NM southwest of Al Mukalla, Yemen. A Bulk Carrier travelling eastbound in the IRTC was approached on the port side by a dark blue skiff with 6 unidentified, armed persons on board. Four shots were fired in quick succession from the skiff and warning shots were returned by the armed security team onboard the Bulk Carrier. The skiff has moved away and the Bulk Carrier is continuing its voyage. The Master has reported no damage to the vessel and no injuries to any crew members. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
-      },
-      {
-        "date": "2026-11-18",
+        "date": "2026-12-21",
         "type": "Attack",
-        "title": "Attack UKMTO #212 18 November 2026 UKMTO has received a time-late report of an incident 6NM north of Khasab, Oman. A tanker was struck by an unknown projectile in the engine room while transiting outbound through the Strait of Hormuz. The crew are safe and accounted for. Damage assessment, and environmental impact are unknown at the time of this report. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
+        "title": "UKMTO #259 · Tanker · Northern Arabian Gulf"
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-12-21",
         "type": "Attack",
-        "title": "Attack UKMTO #211 18 November 2026 UKMTO WARNING 211-26 - UKMTO has received a time-late report of an incident 13NM north of Khasab, Oman. Local authorities report a tanker was struck by an unknown projectile within the Strait of Hormuz. A fire occurred onboard, which has since been extinguished. Search and rescue efforts are underway for a missing crew member, currently unaccounted for. Vessel damage assessment and environmental impact are unknown at the time of this report. Vessels are advised to transit with caution and report any suspicious activity to UKMTO. Attempted Boarding UKMTO #210 17 November 2026 UKMTO WARNING 210-26: UKMTO has received a report of an incident 50NM southwest of Al Mukalla, Yemen. Local authorities reported a Cargo vessel being approached by small skiff with weapons and ladders onboard. The unauthorised personnel attempted to board the Cargo vessel but the Ar"
+        "title": "UKMTO #257 · Tanker · Strait of Hormuz"
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-12-20",
         "type": "Attack",
-        "title": "Attack UKMTO #208 16 November 2026 UKMTO WARNING 208-226. UKMTO has received a report of an incident 7NM north of Khasab, Oman. A third-party has reported an attack involving a tanker transiting the Strait of Hormuz, disabling the vessel and resulting in an engine room fire. The crew have been reported safe. Damage assessment, and environmental impact are unknown at the time of this report. UPDATE 001-170745Z: UKMTO has received reports from a maritime security agency that the vessel sustained a second strike, which caused a fired onboard. The crew are currently unaccounted for, and damage assessment is unknown at present. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
+        "title": "UKMTO #256 · Cargo · Strait of Hormuz"
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-12-20",
         "type": "Attack",
-        "title": "Attack UKMTO #207 16 November 2026 UKMTO has received a report of an incident in the Strait of Hormuz. The Company Security Officer of a Tanker has reported the vessel being struck by an unknown projectile whilst transiting outbound. This resulted in a fire in the engine room. No casualties have been reported and all crew have been accounted for. Damage assessment and environmental impact unknown at present. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
+        "title": "UKMTO #260 · Tanker · Southern Red Sea"
       },
       {
-        "date": "2026-11-16",
-        "type": "Suspicious Activity",
-        "title": "Suspicious Activity UKMTO #206 16 November 2026 UKMTO WARNING 206-26 - SUSPICIOUS ACTIVITY Incident Date: 16 Nov 26 Incident Time: 0330UTC UKMTO has received a report of an incident 430NM east of Socotra, Yemen. The Master of a tanker has reported being approached by a possible mothership and skiff in position 1202N 06147E. Four armed persons were sighted onboard the skiff, with a ladder also visible. Vessels are advised to transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate."
+        "date": "2026-12-20",
+        "type": "Attack",
+        "title": "UKMTO #255 · Tanker · Northern Arabian Gulf"
+      },
+      {
+        "date": "2026-12-17",
+        "type": "Attack",
+        "title": "UKMTO #250 · Tanker · Gulf of Aden"
+      },
+      {
+        "date": "2026-12-17",
+        "type": "Attack",
+        "title": "UKMTO #249 · Other · Gulf of Oman"
+      },
+      {
+        "date": "2026-12-17",
+        "type": "Attack",
+        "title": "UKMTO #254 · Tanker · Strait of Hormuz"
+      },
+      {
+        "date": "2026-12-17",
+        "type": "Attack",
+        "title": "UKMTO #253 · Tanker · Northern Arabian Gulf"
+      },
+      {
+        "date": "2026-12-17",
+        "type": "Attack",
+        "title": "UKMTO #252 · Tanker · Strait of Hormuz"
+      },
+      {
+        "date": "2026-12-16",
+        "type": "Attack",
+        "title": "UKMTO #251 · Tanker · Northern Arabian Gulf"
+      },
+      {
+        "date": "2026-12-16",
+        "type": "Attack",
+        "title": "UKMTO #248 · Tanker · Northern Arabian Gulf"
+      },
+      {
+        "date": "2026-12-15",
+        "type": "Attack",
+        "title": "UKMTO #247 · Other · Strait of Hormuz"
+      },
+      {
+        "date": "2026-12-15",
+        "type": "Attack",
+        "title": "UKMTO #245 · Tanker · Strait of Hormuz"
       }
-    ]
+    ],
+    "stale": false,
+    "fetched_at": "2026-12-22T17:34:40.413666+00:00"
   },
   "stocks": {
-    "latest": 1501299,
-    "change": 6031,
-    "date": "2026-11-13",
+    "latest": 1493585,
+    "change": -4851,
+    "date": "2026-12-11",
     "history": [
-      {
-        "date": "2026-10-09",
-        "value": 1506999.0
-      },
-      {
-        "date": "2026-10-16",
-        "value": 1498245.0
-      },
-      {
-        "date": "2026-10-23",
-        "value": 1495139.0
-      },
-      {
-        "date": "2026-10-30",
-        "value": 1486558.0
-      },
       {
         "date": "2026-11-06",
         "value": 1495268.0
@@ -208,16 +236,34 @@
       {
         "date": "2026-11-13",
         "value": 1501299.0
+      },
+      {
+        "date": "2026-11-20",
+        "value": 1496032.0
+      },
+      {
+        "date": "2026-11-27",
+        "value": 1495197.0
+      },
+      {
+        "date": "2026-12-04",
+        "value": 1498436.0
+      },
+      {
+        "date": "2026-12-11",
+        "value": 1493585.0
       }
-    ]
+    ],
+    "stale": false,
+    "fetched_at": "2026-12-22T17:34:40.413666+00:00"
   },
   "score": {
-    "value": 3,
+    "value": 5,
     "label": "Segnale misto/attenzione",
-    "signal": "SELL"
+    "signal": "NEUTRAL"
   },
   "brent": {
-    "price": 89.27,
-    "ts": 1795430098
+    "price": 90.98,
+    "ts": 1797960278
   }
 }
