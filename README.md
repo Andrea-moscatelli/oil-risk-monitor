@@ -25,7 +25,8 @@ L'URL sarà normalmente:
 
 - VLCC: CommodityScope, indice giornaliero. Non è una quotazione TCE.
 - Incidenti: UKMTO, conteggio degli eventi classificati Attack negli ultimi 7 giorni.
-- USA: EIA, dati settimanali.
+- USA: EIA, dati settimanali (API ufficiale). Richiedi una [chiave gratuita](https://www.eia.gov/opendata/register.php) e salvala in **Settings → Secrets and variables → Actions** come `EIA_API_KEY`; senza, viene usata la chiave dimostrativa, con limiti molto bassi.
+- Se una fonte non risponde, viene mostrato il suo ultimo valore valido con l'avviso "non aggiornato" e il segnale non entra nel track record.
 - OECD: IEA, dati mensili; l'ultimo dato può essere più vecchio dei dati USA.
 - Il punteggio è un indicatore sintetico creato per questa dashboard, non un indicatore ufficiale.
 

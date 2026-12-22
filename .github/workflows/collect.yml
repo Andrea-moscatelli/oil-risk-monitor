@@ -16,6 +16,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium
       - run: python collector.py
+        env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
       - name: Commit data
         run: |
           git config user.name "oil-risk-bot"
