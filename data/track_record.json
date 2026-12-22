@@ -1960,5 +1960,17 @@
   "status": "pending",
   "reason": null,
   "outcome": null
+ },
+ {
+  "timestamp": "2026-12-22T21:57:21.147604+00:00",
+  "score": 5,
+  "score_version": 1,
+  "signal": "NEUTRAL",
+  "target_ts": "2026-12-23T21:57:21.147604+00:00",
+  "brent_entry": 91.46,
+  "brent_entry_ts": "2026-12-22T21:45:11+00:00",
+  "status": "pending",
+  "reason": null,
+  "outcome": null
  }
 ]
