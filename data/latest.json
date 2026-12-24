@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:35:04.554220+00:00",
+  "updated_at": "2026-12-24T17:43:59.590028+00:00",
   "vlcc": {
     "latest": 1332.4,
     "date": "2026-12-10",
@@ -128,13 +128,18 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T10:35:04.554220+00:00"
+    "fetched_at": "2026-12-24T17:43:59.590028+00:00"
   },
   "attacks": {
-    "count": 18,
+    "count": 19,
     "window": "2026-12-17 → 2026-12-24",
-    "change7dText": "18 attacchi verificati UKMTO",
+    "change7dText": "19 attacchi verificati UKMTO",
     "events": [
+      {
+        "date": "2026-12-24",
+        "type": "Attack",
+        "title": "UKMTO #269 · Cargo · Strait of Hormuz"
+      },
       {
         "date": "2026-12-24",
         "type": "Attack",
@@ -227,7 +232,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T10:35:04.554220+00:00"
+    "fetched_at": "2026-12-24T17:43:59.590028+00:00"
   },
   "stocks": {
     "latest": 1485573,
@@ -260,7 +265,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T10:35:04.554220+00:00"
+    "fetched_at": "2026-12-24T17:43:59.590028+00:00"
   },
   "score": {
     "value": 6,
@@ -268,7 +273,7 @@
     "signal": "NEUTRAL"
   },
   "brent": {
-    "price": 88.19,
-    "ts": 1798107906
+    "price": 88.23,
+    "ts": 1798133639
   }
 }
