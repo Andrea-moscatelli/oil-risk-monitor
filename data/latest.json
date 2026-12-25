@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:53:06.907825+00:00",
+  "updated_at": "2026-12-25T03:05:18.422030+00:00",
   "vlcc": {
     "latest": 1332.4,
     "date": "2026-12-10",
@@ -128,12 +128,12 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T22:53:06.907825+00:00"
+    "fetched_at": "2026-12-25T03:05:18.422030+00:00"
   },
   "attacks": {
-    "count": 19,
-    "window": "2026-12-17 → 2026-12-24",
-    "change7dText": "19 attacchi verificati UKMTO",
+    "count": 14,
+    "window": "2026-12-18 → 2026-12-25",
+    "change7dText": "14 attacchi verificati UKMTO",
     "events": [
       {
         "date": "2026-12-24",
@@ -204,35 +204,10 @@
         "date": "2026-12-20",
         "type": "Attack",
         "title": "UKMTO #255 · Tanker · Northern Arabian Gulf"
-      },
-      {
-        "date": "2026-12-17",
-        "type": "Attack",
-        "title": "UKMTO #250 · Tanker · Gulf of Aden"
-      },
-      {
-        "date": "2026-12-17",
-        "type": "Attack",
-        "title": "UKMTO #249 · Other · Gulf of Oman"
-      },
-      {
-        "date": "2026-12-17",
-        "type": "Attack",
-        "title": "UKMTO #254 · Tanker · Strait of Hormuz"
-      },
-      {
-        "date": "2026-12-17",
-        "type": "Attack",
-        "title": "UKMTO #253 · Tanker · Northern Arabian Gulf"
-      },
-      {
-        "date": "2026-12-17",
-        "type": "Attack",
-        "title": "UKMTO #252 · Tanker · Strait of Hormuz"
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T22:53:06.907825+00:00"
+    "fetched_at": "2026-12-25T03:05:18.422030+00:00"
   },
   "stocks": {
     "latest": 1485573,
@@ -265,7 +240,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T22:53:06.907825+00:00"
+    "fetched_at": "2026-12-25T03:05:18.422030+00:00"
   },
   "score": {
     "value": 6,
