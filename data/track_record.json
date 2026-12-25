@@ -2083,5 +2083,17 @@
   "status": "pending",
   "reason": null,
   "outcome": null
+ },
+ {
+  "timestamp": "2026-12-25T10:29:52.788926+00:00",
+  "score": 6,
+  "score_version": 1,
+  "signal": "NEUTRAL",
+  "target_ts": "2026-12-27T22:00:00+00:00",
+  "brent_entry": 88.22,
+  "brent_entry_ts": "2026-12-24T18:43:37+00:00",
+  "status": "pending",
+  "reason": null,
+  "outcome": null
  }
 ]

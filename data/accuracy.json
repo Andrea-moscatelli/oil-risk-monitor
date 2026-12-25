@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25T03:05:18.422030+00:00",
+  "updated_at": "2026-12-25T10:29:52.788926+00:00",
   "horizon_h": 24,
   "thresholds": {
     "buy_above": 6,
     "sell_below": 4
   },
   "counts": {
-    "total": 145,
+    "total": 146,
     "evaluated": 115,
-    "pending": 5,
+    "pending": 6,
     "skipped": 25
   },
   "baseline": {
