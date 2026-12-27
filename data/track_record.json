@@ -2032,9 +2032,12 @@
   "target_ts": "2026-12-25T03:14:54.084033+00:00",
   "brent_entry": 88.04,
   "brent_entry_ts": "2026-12-24T03:04:53+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 88.5,
+  "brent_exit_ts": "2026-12-27T23:00:00+00:00",
+  "ret24h_pct": 0.522
  },
  {
   "timestamp": "2026-12-24T10:35:04.554220+00:00",
@@ -2044,9 +2047,12 @@
   "target_ts": "2026-12-25T10:35:04.554220+00:00",
   "brent_entry": 88.19,
   "brent_entry_ts": "2026-12-24T10:25:06+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 88.5,
+  "brent_exit_ts": "2026-12-27T23:00:00+00:00",
+  "ret24h_pct": 0.352
  },
  {
   "timestamp": "2026-12-24T17:43:59.590028+00:00",
@@ -2056,9 +2062,12 @@
   "target_ts": "2026-12-25T17:43:59.590028+00:00",
   "brent_entry": 88.23,
   "brent_entry_ts": "2026-12-24T17:33:59+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 88.5,
+  "brent_exit_ts": "2026-12-27T23:00:00+00:00",
+  "ret24h_pct": 0.306
  },
  {
   "timestamp": "2026-12-24T22:53:06.907825+00:00",
@@ -2068,9 +2077,12 @@
   "target_ts": "2026-12-27T22:00:00+00:00",
   "brent_entry": 88.22,
   "brent_entry_ts": "2026-12-24T18:43:37+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 88.5,
+  "brent_exit_ts": "2026-12-27T23:00:00+00:00",
+  "ret24h_pct": 0.317
  },
  {
   "timestamp": "2026-12-25T03:05:18.422030+00:00",
@@ -2080,9 +2092,12 @@
   "target_ts": "2026-12-27T22:00:00+00:00",
   "brent_entry": 88.22,
   "brent_entry_ts": "2026-12-24T18:43:37+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 88.5,
+  "brent_exit_ts": "2026-12-27T23:00:00+00:00",
+  "ret24h_pct": 0.317
  },
  {
   "timestamp": "2026-12-25T10:29:52.788926+00:00",
@@ -2092,9 +2107,12 @@
   "target_ts": "2026-12-27T22:00:00+00:00",
   "brent_entry": 88.22,
   "brent_entry_ts": "2026-12-24T18:43:37+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 88.5,
+  "brent_exit_ts": "2026-12-27T23:00:00+00:00",
+  "ret24h_pct": 0.317
  },
  {
   "timestamp": "2026-12-25T17:44:46.363035+00:00",
@@ -2104,6 +2122,21 @@
   "target_ts": "2026-12-27T22:00:00+00:00",
   "brent_entry": 88.22,
   "brent_entry_ts": "2026-12-24T18:43:37+00:00",
+  "status": "evaluated",
+  "reason": null,
+  "outcome": null,
+  "brent_exit": 88.5,
+  "brent_exit_ts": "2026-12-27T23:00:00+00:00",
+  "ret24h_pct": 0.317
+ },
+ {
+  "timestamp": "2026-12-27T23:52:03.419388+00:00",
+  "score": 6,
+  "score_version": 1,
+  "signal": "NEUTRAL",
+  "target_ts": "2026-12-28T23:52:03.419388+00:00",
+  "brent_entry": 87.56,
+  "brent_entry_ts": "2026-12-27T23:42:07+00:00",
   "status": "pending",
   "reason": null,
   "outcome": null
