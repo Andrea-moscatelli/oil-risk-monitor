@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:47:32.204573+00:00",
+  "updated_at": "2026-12-29T01:53:16.229527+00:00",
   "vlcc": {
     "latest": 1332.4,
     "date": "2026-12-10",
@@ -128,13 +128,18 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-28T17:47:32.204573+00:00"
+    "fetched_at": "2026-12-29T01:53:16.229527+00:00"
   },
   "attacks": {
-    "count": 17,
-    "window": "2026-12-21 → 2026-12-28",
-    "change7dText": "17 attacchi verificati UKMTO",
+    "count": 15,
+    "window": "2026-12-22 → 2026-12-29",
+    "change7dText": "15 attacchi verificati UKMTO",
     "events": [
+      {
+        "date": "2026-12-28",
+        "type": "Attack",
+        "title": "UKMTO #276 · Tanker · Strait of Hormuz"
+      },
       {
         "date": "2026-12-28",
         "type": "Attack",
@@ -204,25 +209,10 @@
         "date": "2026-12-22",
         "type": "Attack",
         "title": "UKMTO #261 · Tanker · Gulf of Oman"
-      },
-      {
-        "date": "2026-12-21",
-        "type": "Attack",
-        "title": "UKMTO #258 · Tanker · Gulf of Oman"
-      },
-      {
-        "date": "2026-12-21",
-        "type": "Attack",
-        "title": "UKMTO #259 · Tanker · Northern Arabian Gulf"
-      },
-      {
-        "date": "2026-12-21",
-        "type": "Attack",
-        "title": "UKMTO #257 · Tanker · Strait of Hormuz"
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-28T17:47:32.204573+00:00"
+    "fetched_at": "2026-12-29T01:53:16.229527+00:00"
   },
   "stocks": {
     "latest": 1485573,
@@ -255,7 +245,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-28T17:47:32.204573+00:00"
+    "fetched_at": "2026-12-29T01:53:16.229527+00:00"
   },
   "score": {
     "value": 6,
@@ -263,7 +253,7 @@
     "signal": "NEUTRAL"
   },
   "brent": {
-    "price": 87.57,
-    "ts": 1798479455
+    "price": 88.74,
+    "ts": 1798508570
   }
 }
