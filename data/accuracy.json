@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T01:53:16.229527+00:00",
+  "updated_at": "2026-12-29T09:33:44.230531+00:00",
   "horizon_h": 24,
   "thresholds": {
     "buy_above": 6,
     "sell_below": 4
   },
   "counts": {
-    "total": 151,
-    "evaluated": 123,
+    "total": 152,
+    "evaluated": 124,
     "pending": 3,
     "skipped": 25
   },
   "baseline": {
-    "n": 123,
-    "up_rate": 0.5203252032520326,
-    "down_rate": 0.4715447154471545,
-    "avg_ret_pct": -0.2856260162601626
+    "n": 124,
+    "up_rate": 0.5241935483870968,
+    "down_rate": 0.46774193548387094,
+    "avg_ret_pct": -0.2823225806451613
   },
   "signals": {
     "BUY": {
@@ -23,8 +23,8 @@
       "hits": 2,
       "hit_rate": 0.6666666666666666,
       "avg_signed_ret_pct": 0.623,
-      "baseline_rate": 0.5203252032520326,
-      "p_value": 0.5304710116306002,
+      "baseline_rate": 0.5241935483870968,
+      "p_value": 0.5362620002685374,
       "pending": 0
     },
     "SELL": {
@@ -32,8 +32,8 @@
       "hits": 12,
       "hit_rate": 0.631578947368421,
       "avg_signed_ret_pct": 1.1058947368421053,
-      "baseline_rate": 0.4715447154471545,
-      "p_value": 0.12147928863994947,
+      "baseline_rate": 0.46774193548387094,
+      "p_value": 0.1148258934165521,
       "pending": 0
     }
   },
@@ -76,9 +76,9 @@
     },
     {
       "score": 6,
-      "n": 53,
-      "up_rate": 0.5471698113207547,
-      "avg_ret_pct": -0.2530754716981132
+      "n": 54,
+      "up_rate": 0.5555555555555556,
+      "avg_ret_pct": -0.24609259259259256
     },
     {
       "score": 7,
