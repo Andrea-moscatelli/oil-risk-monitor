@@ -2212,9 +2212,12 @@
   "target_ts": "2026-12-30T18:00:13.051310+00:00",
   "brent_entry": 87.51,
   "brent_entry_ts": "2026-12-29T17:50:01+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 84.70999908447266,
+  "brent_exit_ts": "2026-12-30T19:00:00+00:00",
+  "ret24h_pct": -3.2
  },
  {
   "timestamp": "2026-12-29T23:37:20.217818+00:00",
