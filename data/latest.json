@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:23:39.955052+00:00",
+  "updated_at": "2026-12-30T15:07:49.912961+00:00",
   "vlcc": {
     "latest": 1332.4,
     "date": "2026-12-10",
@@ -128,13 +128,18 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-30T06:23:39.955052+00:00"
+    "fetched_at": "2026-12-30T15:07:49.912961+00:00"
   },
   "attacks": {
-    "count": 16,
+    "count": 17,
     "window": "2026-12-23 → 2026-12-30",
-    "change7dText": "16 attacchi verificati UKMTO",
+    "change7dText": "17 attacchi verificati UKMTO",
     "events": [
+      {
+        "date": "2026-12-30",
+        "type": "Attack",
+        "title": "UKMTO #281 · Cargo · Gulf of Oman"
+      },
       {
         "date": "2026-12-30",
         "type": "Attack",
@@ -217,7 +222,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-30T06:23:39.955052+00:00"
+    "fetched_at": "2026-12-30T15:07:49.912961+00:00"
   },
   "stocks": {
     "latest": 1485573,
@@ -249,7 +254,7 @@
         "value": 1485573.0
       }
     ],
-    "stale": false,
+    "stale": true,
     "fetched_at": "2026-12-30T06:23:39.955052+00:00"
   },
   "score": {
@@ -258,7 +263,7 @@
     "signal": "NEUTRAL"
   },
   "brent": {
-    "price": 86.14,
-    "ts": 1798611244
+    "price": 84.88,
+    "ts": 1798642700
   }
 }
