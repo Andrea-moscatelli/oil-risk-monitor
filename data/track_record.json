@@ -2227,9 +2227,12 @@
   "target_ts": "2026-12-30T23:37:20.217818+00:00",
   "brent_entry": 86.9,
   "brent_entry_ts": "2026-12-29T23:24:59+00:00",
-  "status": "pending",
+  "status": "evaluated",
   "reason": null,
-  "outcome": null
+  "outcome": null,
+  "brent_exit": 85.3499984741211,
+  "brent_exit_ts": "2026-12-31T00:00:00+00:00",
+  "ret24h_pct": -1.784
  },
  {
   "timestamp": "2026-12-30T06:23:39.955052+00:00",
@@ -2239,6 +2242,18 @@
   "target_ts": "2026-12-31T06:23:39.955052+00:00",
   "brent_entry": 86.14,
   "brent_entry_ts": "2026-12-30T06:14:04+00:00",
+  "status": "pending",
+  "reason": null,
+  "outcome": null
+ },
+ {
+  "timestamp": "2026-12-31T02:41:44.886100+00:00",
+  "score": 6,
+  "score_version": 1,
+  "signal": "NEUTRAL",
+  "target_ts": "2027-01-01T02:41:44.886100+00:00",
+  "brent_entry": 86.5,
+  "brent_entry_ts": "2026-12-31T02:04:30+00:00",
   "status": "pending",
   "reason": null,
   "outcome": null

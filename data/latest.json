@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:22:53.177507+00:00",
+  "updated_at": "2026-12-31T02:41:44.886100+00:00",
   "vlcc": {
     "latest": 1332.4,
     "date": "2026-12-10",
@@ -128,12 +128,12 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-30T21:22:53.177507+00:00"
+    "fetched_at": "2026-12-31T02:41:44.886100+00:00"
   },
   "attacks": {
-    "count": 17,
-    "window": "2026-12-23 → 2026-12-30",
-    "change7dText": "17 attacchi verificati UKMTO",
+    "count": 15,
+    "window": "2026-12-24 → 2026-12-31",
+    "change7dText": "15 attacchi verificati UKMTO",
     "events": [
       {
         "date": "2026-12-30",
@@ -209,20 +209,10 @@
         "date": "2026-12-24",
         "type": "Attack",
         "title": "UKMTO #268 · Tanker · Gulf of Oman"
-      },
-      {
-        "date": "2026-12-23",
-        "type": "Attack",
-        "title": "UKMTO #266 · Tanker · Northern Arabian Gulf"
-      },
-      {
-        "date": "2026-12-23",
-        "type": "Attack",
-        "title": "UKMTO #265 · Tanker · Southern Arabian Gulf"
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-30T21:22:53.177507+00:00"
+    "fetched_at": "2026-12-31T02:41:44.886100+00:00"
   },
   "stocks": {
     "latest": 1485573,
@@ -254,8 +244,8 @@
         "value": 1485573.0
       }
     ],
-    "stale": true,
-    "fetched_at": "2026-12-30T06:23:39.955052+00:00"
+    "stale": false,
+    "fetched_at": "2026-12-31T02:41:44.886100+00:00"
   },
   "score": {
     "value": 6,
@@ -263,7 +253,7 @@
     "signal": "NEUTRAL"
   },
   "brent": {
-    "price": 85.1,
-    "ts": 1798664621
+    "price": 86.5,
+    "ts": 1798682670
   }
 }
