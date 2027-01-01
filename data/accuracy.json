@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T08:17:16.233006+00:00",
+  "updated_at": "2027-01-01T17:23:32.630129+00:00",
   "horizon_h": 24,
   "thresholds": {
     "buy_above": 6,
     "sell_below": 4
   },
   "counts": {
-    "total": 159,
+    "total": 160,
     "evaluated": 130,
-    "pending": 4,
+    "pending": 5,
     "skipped": 25
   },
   "baseline": {
@@ -34,7 +34,7 @@
       "avg_signed_ret_pct": 1.1058947368421053,
       "baseline_rate": 0.4846153846153846,
       "p_value": 0.14634476011141048,
-      "pending": 2
+      "pending": 3
     }
   },
   "by_score": [
