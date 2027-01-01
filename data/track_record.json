@@ -2284,5 +2284,17 @@
   "status": "pending",
   "reason": null,
   "outcome": null
+ },
+ {
+  "timestamp": "2027-01-01T00:33:59.738775+00:00",
+  "score": 3,
+  "score_version": 1,
+  "signal": "SELL",
+  "target_ts": "2027-01-03T22:00:00+00:00",
+  "brent_entry": 90.26,
+  "brent_entry_ts": "2026-12-31T21:59:50+00:00",
+  "status": "pending",
+  "reason": null,
+  "outcome": null
  }
 ]
