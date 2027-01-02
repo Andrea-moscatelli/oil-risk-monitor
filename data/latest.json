@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:42:06.291446+00:00",
+  "updated_at": "2027-01-02T19:25:56.732077+00:00",
   "vlcc": {
     "latest": 1332.4,
     "date": "2026-12-10",
@@ -128,17 +128,32 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2027-01-02T13:42:06.291446+00:00"
+    "fetched_at": "2027-01-02T19:25:56.732077+00:00"
   },
   "attacks": {
-    "count": 14,
+    "count": 17,
     "window": "2026-12-26 → 2027-01-02",
-    "change7dText": "14 attacchi verificati UKMTO",
+    "change7dText": "17 attacchi verificati UKMTO",
     "events": [
       {
         "date": "2027-01-02",
         "type": "Attack",
+        "title": "UKMTO #6 · Tanker · Gulf of Oman"
+      },
+      {
+        "date": "2027-01-02",
+        "type": "Attack",
+        "title": "UKMTO #5 · Tanker · Southern Red Sea"
+      },
+      {
+        "date": "2027-01-02",
+        "type": "Attack",
         "title": "UKMTO #4 · Tanker · Gulf of Oman"
+      },
+      {
+        "date": "2027-01-02",
+        "type": "Attack",
+        "title": "UKMTO #7 · Cargo · Gulf of Oman"
       },
       {
         "date": "2027-01-01",
@@ -212,7 +227,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2027-01-02T13:42:06.291446+00:00"
+    "fetched_at": "2027-01-02T19:25:56.732077+00:00"
   },
   "stocks": {
     "latest": 1487856,
@@ -245,7 +260,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2027-01-02T13:42:06.291446+00:00"
+    "fetched_at": "2027-01-02T19:25:56.732077+00:00"
   },
   "score": {
     "value": 3,
