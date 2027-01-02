@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:36:12.923400+00:00",
+  "updated_at": "2027-01-02T06:09:59.338297+00:00",
   "vlcc": {
     "latest": 1332.4,
     "date": "2026-12-10",
@@ -128,12 +128,12 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2027-01-01T23:36:12.923400+00:00"
+    "fetched_at": "2027-01-02T06:09:59.338297+00:00"
   },
   "attacks": {
-    "count": 14,
-    "window": "2026-12-25 → 2027-01-01",
-    "change7dText": "14 attacchi verificati UKMTO",
+    "count": 13,
+    "window": "2026-12-26 → 2027-01-02",
+    "change7dText": "13 attacchi verificati UKMTO",
     "events": [
       {
         "date": "2027-01-01",
@@ -204,15 +204,10 @@
         "date": "2026-12-26",
         "type": "Attack",
         "title": "UKMTO #274 · Tanker · Strait of Hormuz"
-      },
-      {
-        "date": "2026-12-25",
-        "type": "Attack",
-        "title": "UKMTO #270 · Tanker · Northern Arabian Gulf"
       }
     ],
     "stale": false,
-    "fetched_at": "2027-01-01T23:36:12.923400+00:00"
+    "fetched_at": "2027-01-02T06:09:59.338297+00:00"
   },
   "stocks": {
     "latest": 1487856,
@@ -244,7 +239,7 @@
         "value": 1487856.0
       }
     ],
-    "stale": false,
+    "stale": true,
     "fetched_at": "2027-01-01T23:36:12.923400+00:00"
   },
   "score": {
